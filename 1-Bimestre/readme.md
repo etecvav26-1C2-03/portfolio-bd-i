@@ -1,5 +1,3 @@
----
-
 
 ## 📋 Cronograma - 1 Bimestre 
 
@@ -11,5 +9,3 @@
 | M3 | ATV-003 associação esportiva.DER | 21/05/2026 | [Abrir](https://github.com/etecvav26-1C2-03/portifolio-bd/blob/main/1-Bimestre/DER/ex03-associacao-esportiva.png)|Nome do arquivo: ex03-associacao-esportiva.png |
 | M4 | ATV-004 cooperativa agrícola.DER | 21/05/2026 | [Abrir](https://github.com/etecvav26-1C2-03/portifolio-bd/blob/main/1-Bimestre/DER/ex04-cooperativa-agricola.png)|Nome do arquivo: ex04-cooperativa-agricola.png |
 
-
----
