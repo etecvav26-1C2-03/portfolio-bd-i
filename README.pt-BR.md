@@ -18,4 +18,3 @@ O repositório reúne as atividades da matéria, separadas por bimestre. Nesta m
 ## Créditos
 
 - Felipe Barbosa Santos, Eduardo Bargueiras e Gabriel Fernandes Barbarini.
-- Guilherme Lakonski, que fez parte do grupo em 2026.

@@ -18,4 +18,3 @@ The repository gathers the class activities, grouped by term. This subject has n
 ## Credits
 
 - Felipe Barbosa Santos, Eduardo Bargueiras and Gabriel Fernandes Barbarini.
-- Guilherme Lakonski, who was part of the group in 2026.
