@@ -1,23 +1,21 @@
-# 📌portfolio-bd  (Banco de Dados)
+# Banco de Dados I (Databases I)
 
-- Turma: 1C2
-- Disciplina: BD - BANCO DE DADOS
-- Grupo: Eduardo, Felipe, Gabriel e Guilherme
+[English](README.md)
 
-### 🎯 Objetivo
-- Este portfólio foi desenvolvido com o objetivo de registrar e apresentar os conhecimentos adquiridos na disciplina de BD (Banco de Dados) conforme a professora Luciana pediu. Ao longo das atividades, estudamos diversas linguagens e aprendemos a resolver problemas com elas.
+Portfólio de estudo de Banco de Dados I, 1º ano (2026). Turma 1C2 do técnico em Desenvolvimento de Sistemas da ETEC Vasco Antonio Venchiarutti, em Jundiaí. Professora: Luciana.
 
-- O repositório reúne exercícios, projetos e atividades realizadas durante a disciplina, demonstrando a evolução do aprendizado e a aplicação prática dos conteúdos estudados. Além disso, este trabalho foi desenvolvido em equipe por quatro integrantes, promovendo a colaboração, a divisão de tarefas e o compartilhamento de conhecimentos entre os membros do grupo.
+O repositório reúne as atividades da matéria, separadas por bimestre. Nesta matéria não houve trios: o grupo trabalhou junto.
 
-- Dessa forma, este portfólio serve como uma demonstração das habilidades desenvolvidas ao longo do curso e como um registro da trajetória de aprendizagem na área de programação.
+## Conteúdo
 
+| Bimestre | O que tem |
+|---|---|
+| [1º bimestre](term-1) | Diagramas entidade-relacionamento (DER) de quatro exercícios |
+| [2º bimestre](term-2) | Modelos relacionais (MR) dos mesmos quatro exercícios |
+| [3º bimestre](term-3) | Ainda não preenchido |
+| [4º bimestre](term-4) | Ainda não preenchido |
 
-### ➡️ Linguagem atual
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+## Créditos
 
-
-### 👥 Trios
-
-- Esta matéria não tem trios.
-
-
+- Felipe Barbosa Santos, Eduardo Bargueiras e Gabriel Fernandes Barbarini.
+- Guilherme Lakonski, que fez parte do grupo em 2026.
